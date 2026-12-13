@@ -1,0 +1,7 @@
+# the sound and everything rendered with it stay local
+audio.wav
+*.mov
+*.mp4
+out/
+frames/
+fonts/*.woff2
